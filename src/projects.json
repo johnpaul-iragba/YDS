@@ -1,0 +1,63 @@
+[
+  {
+    "id": "jpstar",
+    "name": "JP$TAR",
+    "category": "E-commerce",
+    "status": "In-house storefront",
+    "summary": "Independent streetwear store with an immersive product experience, customer accounts, and online checkout.",
+    "description": "An independent streetwear brand, with a shopping platform developed around an immersive product experience.",
+    "goal": "Give an independent clothing brand a distinct online presence with responsive shopping and a manageable product catalog.",
+    "solution": "Custom React storefront, a Three.js product viewer, Supabase customer accounts and admin tools, and Stripe checkout integration tested in sandbox mode.",
+    "role": "Design, frontend development, ecommerce workflows and technical integration. JP$TAR is an in-house portfolio project, not an external client claim.",
+    "tags": [
+      "React + Vite",
+      "Three.js",
+      "Supabase",
+      "Stripe"
+    ],
+    "image": "/images/jpstar-storefront.png",
+    "imageAlt": "JP$TAR storefront featuring its interactive 3D naira jacket",
+    "url": "https://jpstar-v5.vercel.app/",
+    "featured": true
+  },
+  {
+    "id": "real-estate",
+    "name": "EstateHub",
+    "category": "Web apps",
+    "status": "Deployed portfolio project",
+    "summary": "A modern property discovery website for exploring homes, saving listings and listing properties.",
+    "description": "EstateHub is a real estate web experience that brings property discovery, search and listing tools together in an editorial, responsive interface.",
+    "goal": "Make finding a home or exploring a new place simple, visual and welcoming.",
+    "solution": "A property-led homepage, location and property search, Explore, Saved and My listings sections, and a List a property entry point.",
+    "role": "Brand refresh, responsive interface design and frontend development.",
+    "tags": [
+      "React",
+      "Property discovery",
+      "Responsive design"
+    ],
+    "featured": true,
+    "image": "/images/estatehub.webp",
+    "imageAlt": "EstateHub homepage with a contemporary house photograph, location search and property browsing navigation",
+    "url": "https://airbnb-brown-seven.vercel.app/"
+  },
+  {
+    "id": "edufinance",
+    "name": "EduFinance",
+    "category": "Web apps",
+    "status": "Deployed portfolio project",
+    "summary": "A student finance tracker with expense charts, tuition and loan balances, scholarship deadlines and savings goals.",
+    "description": "A student-focused finance dashboard built to organize education expenses and personal budgets in one workspace.",
+    "goal": "Help students understand their spending and keep track of education costs and funding deadlines.",
+    "solution": "A dashboard with spending summaries, expense tracking, tuition and loan balances, scholarship deadlines and savings goals. The screenshot shows a demo account with sample data.",
+    "role": "Interface design and frontend development for a student finance application.",
+    "tags": [
+      "React + Vite",
+      "Dashboard UX",
+      "Responsive design"
+    ],
+    "featured": true,
+    "image": "/images/edufinance.webp",
+    "imageAlt": "EduFinance demo dashboard showing expense charts, tuition and loan balances, and scholarship deadlines",
+    "url": "https://edu-finance-sepia.vercel.app/"
+  }
+]
